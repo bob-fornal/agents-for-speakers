@@ -1,0 +1,7 @@
+The client works for me. Well, their systems do, but they were never built for outsiders.
+
+For eight weeks I worked as a Forward Deployed Engineer, embedded with a client to build a customer-facing portal on top of their databases, API endpoints, SharePoint and more. Their tooling and processes were designed for internal teams, and much of the work still ran by hand. My way of working was different: AI agents did a lot of the typing ... roughly 85 pull requests and close to 400 commits of it. Something had to change, and part of the FDE job turned out to be positive disruption: helping the client see why.
+
+In this session, I'll walk through what that FDE work looked like and the processes that had to evolve along the way: onboarding and access, how decisions got made and written down, how work was briefed to agents, how it was reviewed and merged, and how testing fit into 30 minutes of CI.
+
+Whether you're stepping into an FDE role or bringing agents into a team that isn't ready for them, you'll leave with a checklist of before-and-after process changes you can put to work right away.

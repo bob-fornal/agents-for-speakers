@@ -443,6 +443,7 @@ Refresh each year: fetch the new schedule to a **new** `data/<conf>-<year>.json`
   write-like-bob/             Copied from agent-bob (unchanged)
 tools/                        fetch, analyze, check, score (see Tools)
 examples/kcdc-cfp-talk/       Worked example: four drafts, scored
+examples/fde-client-works-for-me/  Worked example: full talk rework ("Positive Disruption: When the Client Works for Me")
 docs/
   methodology.md              Data sources, analysis method, limits, copyright handling
   data-conventions.md         Conference × year: file naming, stamping, multi-year tools, refresh steps
